@@ -1,0 +1,23 @@
+ion-content {
+  --background: var(--ion-color-light, #f4f5f8);
+}
+
+form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+ion-item {
+  --background: #ffffff;
+  --border-radius: 10px;
+  --padding-start: 14px;
+  --inner-padding-end: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+ion-text[color='danger'] {
+  display: block;
+  margin-top: 6px;
+  padding-left: 6px;
+  font-size: 0.82rem;
+}
