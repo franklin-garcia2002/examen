@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-pantalla-principal',
@@ -6,10 +7,12 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./pantalla-principal.component.scss'],
   standalone: false,
 })
-export class PantallaPrincipalComponent  implements OnInit {
+export class PantallaPrincipalComponent implements OnInit {
+  constructor(private router: Router) {}
 
-  constructor() { }
+  ngOnInit(): void {}
 
-  ngOnInit() {}
-
+  irARegistro(): void {
+    this.router.navigate(['/registro-curso']);
+  }
 }

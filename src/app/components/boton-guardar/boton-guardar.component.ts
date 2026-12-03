@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 
 @Component({
   selector: 'app-boton-guardar',
@@ -6,10 +6,14 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./boton-guardar.component.scss'],
   standalone: false,
 })
-export class BotonGuardarComponent  implements OnInit {
+export class BotonGuardarComponent {
+  @Input() deshabilitado = false;
+  @Input() texto = 'Guardar';
+  @Output() guardar = new EventEmitter<void>();
 
-  constructor() { }
-
-  ngOnInit() {}
-
+  onClick(): void {
+    if (!this.deshabilitado) {
+      this.guardar.emit();
+    }
+  }
 }

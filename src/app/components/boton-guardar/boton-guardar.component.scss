@@ -1,0 +1,13 @@
+ion-button {
+  --border-radius: 10px;
+  --background: #3880ff;
+  --background-hover: #3171e0;
+  --background-activated: #2a62c4;
+  --color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+ion-button[disabled] {
+  opacity: 0.5;
+}

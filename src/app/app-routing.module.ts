@@ -1,30 +1,28 @@
 import { NgModule } from '@angular/core';
 import { PreloadAllModules, RouterModule, Routes } from '@angular/router';
+import { PantallaPrincipalComponent } from './components/pantalla-principal/pantalla-principal.component';
+import { RegistroCursoPage } from './registro-curso/registro-curso.page';
 
 const routes: Routes = [
   {
-    path: 'home',
-    loadChildren: () => import('./home/home.module').then( m => m.HomePageModule)
+    path: 'pantalla-principal',
+    component: PantallaPrincipalComponent,
+  },
+  {
+    path: 'registro-curso',
+    component: RegistroCursoPage,
   },
   {
     path: '',
-    redirectTo: 'home',
-    pathMatch: 'full'
-  },
-  {
-    path: 'registro-curso',
-    loadChildren: () => import('./registro-curso/registro-curso.module').then( m => m.RegistroCursoPageModule)
-  },
-  {
-    path: 'registro-curso',
-    loadChildren: () => import('./registro-curso/registro-curso.module').then( m => m.RegistroCursoPageModule)
+    redirectTo: 'pantalla-principal',
+    pathMatch: 'full',
   },
 ];
 
 @NgModule({
   imports: [
-    RouterModule.forRoot(routes, { preloadingStrategy: PreloadAllModules })
+    RouterModule.forRoot(routes, { preloadingStrategy: PreloadAllModules }),
   ],
-  exports: [RouterModule]
+  exports: [RouterModule],
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}

@@ -1,3 +1,8 @@
-<p>
-  boton-guardar works!
-</p>
+<ion-button
+  expand="block"
+  type="button"
+  [disabled]="deshabilitado"
+  (click)="onClick()"
+  class="ion-margin-top">
+  {{ texto }}
+</ion-button>

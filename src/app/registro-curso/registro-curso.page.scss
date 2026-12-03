@@ -1,5 +1,5 @@
 ion-content {
-  --background: var(--ion-color-light, #f4f5f8);
+  --background: #121212;
 }
 
 form {
@@ -7,12 +7,34 @@ form {
   margin: 0 auto;
 }
 
-ion-item {
-  --background: #ffffff;
+.campo-item {
+  --background: #1e1e24;
+  --color: #ffffff;
   --border-radius: 10px;
   --padding-start: 14px;
   --inner-padding-end: 14px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+ion-label {
+  color: #e5e7eb !important;
+  font-weight: 500;
+}
+
+ion-input {
+  --color: #ffffff;
+  --placeholder-color: #9ca3af;
+  --placeholder-opacity: 1;
+  min-height: 42px;
+}
+
+ion-input::part(native) {
+  color: #ffffff;
+}
+
+ion-input::part(native)::placeholder {
+  color: #9ca3af;
+  opacity: 1;
 }
 
 ion-text[color='danger'] {
